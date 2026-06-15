@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Build
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code — puede contener tokens y permisos locales
+.claude/
+
+# Scripts de deploy — contienen credenciales de servidor
+deploy_backend.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Alembic
+*.pyc
